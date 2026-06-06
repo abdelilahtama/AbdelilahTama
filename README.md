@@ -1,4 +1,4 @@
-# Hi, ik ben Abdelilah Tama 👋
+# Hi, ik ben Abdelilah Tama 
 
 ### Data Science & AI student @ Saxion | Toegepaste ML & verantwoorde AI
 
@@ -6,7 +6,7 @@ Tweedejaars **Data Science & AI**-student aan Hogeschool Saxion met focus op **M
 
 ---
 
-## 🛠️ Technische vaardigheden
+##  Technische vaardigheden
 
 **Talen & tools**
 
@@ -27,24 +27,24 @@ Tweedejaars **Data Science & AI**-student aan Hogeschool Saxion met focus op **M
 | CRISP-DM methodiek | Volledige beheersing |
 | Data Visualisatie & interpretatie | Bekwaam |
 
-## 🌱 Wat ik nu leer
+##  Wat ik nu leer
 
 - **Big Data** — momenteel bezig via mijn opleiding; aan het opbouwen van de fundamenten (verwerking en analyse van grote datasets).
 
-## 💼 Werkervaring
+##  Werkervaring
 
 - **Intern Backend** – Elephate.ai *(2026 – heden)*
   - Meekijken en meebouwen aan AI-powered calculatietools voor de installatietechniek.
 
-## 🎓 Opleiding
+##  Opleiding
 
 - **HBO – Applied Data Science & Artificial Intelligence**, Saxion *(2024 – 2028)*
 
-## 🗣️ Talen
+##  Talen
 
 Nederlands · Engels · Arabisch (Darija)
 
-## 📫 Contact
+##  Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelilah-tama-99131632b/)
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:abdelilah123@live.nl)

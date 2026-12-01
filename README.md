@@ -2,7 +2,7 @@
 
 ### Data Science & AI student @ Saxion | Toegepaste ML & verantwoorde AI
 
-Tweedejaars **Data Science & AI**-student aan Hogeschool Saxion met focus op **Machine Learning, Deep Learning en MLOps**. Ik vind het leuk om slimme modellen in de praktijk toe te passen — en denk daarbij na over hoe AI **betrouwbaar, eerlijk en verantwoord** wordt ingezet.
+Derdejaars **Data Science & AI**-student aan Hogeschool Saxion met focus op **Machine Learning, Deep Learning en MLOps**. Ik vind het leuk om slimme modellen in de praktijk toe te passen. Denk daarbij na over hoe AI **betrouwbaar, eerlijk en verantwoord** wordt ingezet.
 
 ---
 
@@ -35,6 +35,9 @@ Tweedejaars **Data Science & AI**-student aan Hogeschool Saxion met focus op **M
 
 - **Intern Backend** – Elephate.ai *(2026 – heden)*
   - Meekijken en meebouwen aan AI-powered calculatietools voor de installatietechniek.
+ 
+- AI & BIM Automatisering - SVP Amersfoort *(2026 nov - heden)*
+  - Werken aan slimme BIM automation tools die helpen met trage processen voor architecten
 
 ##  Opleiding
 
